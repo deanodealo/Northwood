@@ -61,6 +61,14 @@
 .xm-bulb::before { /* cap */
   content: ""; position: absolute; left: 2px; top: -4px; width: 6px; height: 5px; border-radius: 2px; background: #3B3B3B;
 }
+/* Lights along the bottom edge of the header, on every page. They sit
+   inside the header's bottom strip, so they never cover page content. */
+.xm-has-lights { position: relative; }
+.site-header.xm-has-lights { position: fixed; }
+.xm-header-lights { position: absolute; left: 0; right: 0; bottom: 0; height: 20px; pointer-events: none; overflow: hidden; z-index: 1; }
+.xm-header-lights svg.xm-wire { height: 20px; }
+.xm-header-lights .xm-bulb { width: 7px; height: 11px; margin-left: -3.5px; box-shadow: 0 0 7px 1px var(--c), 0 0 14px 2px color-mix(in srgb, var(--c) 40%, transparent); }
+.xm-header-lights .xm-bulb::before { left: 1.5px; top: -3px; width: 4px; height: 4px; }
 @keyframes xmTwinkle { 0%, 100% { opacity: 1; } 50% { opacity: 0.45; filter: brightness(0.8); } }
 
 /* ── Christmas hero (homepage) ────────────────────────────────── */

@@ -1,7 +1,9 @@
 /* ==========================================================================
    CHRISTMAS 2026 (temporary) — see christmas.css for how to switch off.
    - Falling snow across the whole page
-   - String of lights in any element with [data-xm-lights]
+   - String of lights in any element with [data-xm-lights], plus a string
+     along the bottom of the header on every page (the homepage has its
+     own, bigger string under the festive bar instead)
    - Festive hours bar: the × hides it (remembered on this device)
    ========================================================================== */
 (function () {
@@ -25,21 +27,41 @@
   }
 
   // ── Lights ──
+  if (!document.querySelector(".hero--xmas")) {
+    document.querySelectorAll(".site-header, .ab-topbar").forEach(function (hdr) {
+      var strip = document.createElement("div");
+      strip.className = "xm-header-lights";
+      strip.setAttribute("data-xm-lights", "small");
+      strip.setAttribute("aria-hidden", "true");
+      hdr.classList.add("xm-has-lights");
+      hdr.appendChild(strip);
+    });
+  }
   var COLOURS = ["#E8322B", "#F4C542", "#3FB55B", "#FFFFFF", "#4DA3FF"];
-  document.querySelectorAll("[data-xm-lights]").forEach(function (box) {
+  function drawLights(box) {
+    var small = box.getAttribute("data-xm-lights") === "small";
     var w = box.clientWidth || window.innerWidth;
-    var gap = w < 700 ? 34 : 44;
+    var gap = small ? (w < 700 ? 30 : 38) : (w < 700 ? 34 : 44);
     var n = Math.ceil(w / gap) + 1;
-    var sag = 10, pts = [], html = "";
+    var sag = small ? 5 : 10, pts = [], html = "";
     for (var i = 0; i < n; i++) {
       var x = i * gap + gap / 2;
-      var y = 6 + sag * Math.abs(Math.sin((i + 0.5) * Math.PI / 3)); // gentle scallops
+      var y = (small ? 2 : 6) + sag * Math.abs(Math.sin((i + 0.5) * Math.PI / 3)); // gentle scallops
       pts.push(x.toFixed(0) + "," + y.toFixed(1));
       html += '<span class="xm-bulb" style="left:' + x.toFixed(0) + "px;--y:" + (y + 3).toFixed(1) + "px;--c:" + COLOURS[i % COLOURS.length] +
         ";--d:" + (-(i * 0.37) % 2.6).toFixed(2) + 's"></span>';
     }
-    box.innerHTML = '<svg class="xm-wire" viewBox="0 0 ' + w + ' 30" preserveAspectRatio="none" aria-hidden="true"><polyline points="0,6 ' +
+    box.innerHTML = '<svg class="xm-wire" viewBox="0 0 ' + w + ' 30" preserveAspectRatio="none" aria-hidden="true"><polyline points="0,' + (small ? 2 : 6) + ' ' +
       pts.join(" ") + '" fill="none" stroke="#2A2A2A" stroke-width="1.6"/></svg>' + html;
+  }
+  var lightBoxes = document.querySelectorAll("[data-xm-lights]");
+  lightBoxes.forEach(drawLights);
+  // Redraw if the width changes (e.g. phone turned sideways)
+  var lastW = window.innerWidth, rt;
+  window.addEventListener("resize", function () {
+    if (window.innerWidth === lastW) return;
+    lastW = window.innerWidth; clearTimeout(rt);
+    rt = setTimeout(function () { lightBoxes.forEach(drawLights); }, 200);
   });
 
   // ── Snow ──
