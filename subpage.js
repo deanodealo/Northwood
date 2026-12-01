@@ -20,6 +20,14 @@
       nav.classList.remove("is-open");
       toggle.setAttribute("aria-expanded", "false");
     }));
+    // Close the menu when tapping anywhere outside it (same as the homepage).
+    // The toggle is excluded because it already opens/closes on its own click.
+    document.addEventListener("click", e => {
+      if (!nav.classList.contains("is-open")) return;
+      if (nav.contains(e.target) || toggle.contains(e.target)) return;
+      nav.classList.remove("is-open");
+      toggle.setAttribute("aria-expanded", "false");
+    });
   }
 
 
