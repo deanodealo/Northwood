@@ -22,6 +22,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <!-- CHRISTMAS 2026 (temporary): remove with the rest of the Christmas changes in January -->
+  <link rel="stylesheet" href="christmas.css">
   <link rel="icon" type="image/x-icon" href="images/favicon.ico">
   <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
@@ -257,7 +259,8 @@
   <!-- ============ HEADER / NAV ============ -->
   <header class="site-header" id="siteHeader">
     <div class="header-inner">
-      <a href="#top" class="logo">
+      <a href="#top" class="logo xm-has-hat">
+        <svg class="xm-hat" viewBox="0 0 60 48" aria-hidden="true"><path d="M8 38 Q13 9 38 6 Q53 8 54 27 Q46 16 36 18 Q30 26 30 38 Z" fill="#D8262C"/><path d="M14 30 Q20 14 36 11" stroke="#FF6B5E" stroke-width="2" fill="none" opacity=".6"/><rect x="3" y="33" width="36" height="11" rx="5.5" fill="#fff"/><circle cx="54" cy="28" r="6" fill="#fff"/></svg>
         <svg class="logo-img logo-anim" viewBox="0 0 523 141" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Northwood Stadium">
           <image class="la-red-left" x="0" y="0" width="85" height="141" href="data:image/png;base64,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"></image>
           <image class="la-red-right" x="85" y="0" width="86" height="141" href="data:image/png;base64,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"></image>
@@ -425,7 +428,67 @@
   <main id="top">
 
     <!-- ============ HERO ============ -->
-    <section class="hero" id="hero">
+    <section class="hero hero--xmas" id="hero">
+      <!-- CHRISTMAS 2026: festive hours bar, lights, Santa's sleigh and holly -->
+      <div class="xm-bar" role="region" aria-label="Festive opening hours">
+        <div class="xm-bar-inner">
+          <span class="xm-bar-tag"><span aria-hidden="true">🎄</span>Festive hours</span>
+          <span class="xm-bar-long">Closed 25, 26 &amp; 28 Dec and 1 Jan · reduced hours 24, 27 &amp; 29–31 Dec</span>
+          <span class="xm-bar-short">Closed 25, 26, 28 Dec &amp; 1 Jan</span>
+          <a href="christmas-hours.html">See all hours →</a>
+        </div>
+        <button type="button" class="xm-bar-close" aria-label="Hide festive hours">×</button>
+      </div>
+      <div class="xm-lights" data-xm-lights aria-hidden="true"></div>
+      <div class="xm-sleigh" aria-hidden="true"><div>
+        <svg viewBox="0 0 340 100" xmlns="http://www.w3.org/2000/svg">
+          <path d="M122 36 Q160 52 196 47 Q240 40 289 39" stroke="#F4C542" stroke-width="1.6" fill="none"/>
+          <path d="M84 30 Q130 40 192 46" stroke="#5A3A1E" stroke-width="1.2" fill="none"/>
+          <g transform="translate(150 -2)">
+            <g class="xm-legs-b" stroke="#7A4A26" stroke-width="3.6" stroke-linecap="round"><path d="M12 57 L3 71"/><path d="M18 59 L12 74"/></g>
+            <g class="xm-legs-a" stroke="#7A4A26" stroke-width="3.6" stroke-linecap="round"><path d="M38 58 L47 73"/><path d="M44 57 L55 70"/></g>
+            <g fill="#7A4A26"><ellipse cx="28" cy="52" rx="22" ry="10"/><path d="M41 49 Q47 35 53 27 L60 31 Q55 41 49 54 Z"/><ellipse cx="61" cy="26" rx="9.5" ry="5.2" transform="rotate(-12 61 26)"/><path d="M54 22 L49 18 L53 17 Z"/><path d="M7 48 L0 45 L3 52 Z"/></g>
+            <ellipse cx="29" cy="56" rx="13" ry="4" fill="#B98556" opacity=".7"/>
+            <g stroke="#4E3218" stroke-width="2.2" stroke-linecap="round" fill="none"><path d="M57 21 L53 6"/><path d="M54 12 L47 8"/><path d="M58 20 L63 5"/><path d="M61 11 L67 8"/></g>
+            <circle cx="70" cy="24" r="1.6" fill="#2A1A0C"/><circle cx="50" cy="41" r="2.6" fill="#F4C542"/>
+          </g>
+          <g transform="translate(243 -10)">
+            <g class="xm-legs-b" stroke="#7A4A26" stroke-width="3.6" stroke-linecap="round"><path d="M12 57 L3 71"/><path d="M18 59 L12 74"/></g>
+            <g class="xm-legs-a" stroke="#7A4A26" stroke-width="3.6" stroke-linecap="round"><path d="M38 58 L47 73"/><path d="M44 57 L55 70"/></g>
+            <g fill="#7A4A26"><ellipse cx="28" cy="52" rx="22" ry="10"/><path d="M41 49 Q47 35 53 27 L60 31 Q55 41 49 54 Z"/><ellipse cx="61" cy="26" rx="9.5" ry="5.2" transform="rotate(-12 61 26)"/><path d="M54 22 L49 18 L53 17 Z"/><path d="M7 48 L0 45 L3 52 Z"/></g>
+            <ellipse cx="29" cy="56" rx="13" ry="4" fill="#B98556" opacity=".7"/>
+            <g stroke="#4E3218" stroke-width="2.2" stroke-linecap="round" fill="none"><path d="M57 21 L53 6"/><path d="M54 12 L47 8"/><path d="M58 20 L63 5"/><path d="M61 11 L67 8"/></g>
+            <circle cx="70" cy="24" r="1.6" fill="#2A1A0C"/><circle cx="50" cy="41" r="2.6" fill="#F4C542"/>
+          </g>
+          <path d="M20 40 Q13 13 34 9 Q53 13 46 42 Z" fill="#8B5E34"/>
+          <path d="M28 12 Q34 6 40 12" stroke="#5E3D1E" stroke-width="2" fill="none"/>
+          <ellipse cx="64" cy="44" rx="17" ry="16" fill="#D8262C"/>
+          <path d="M70 34 Q82 28 88 16" stroke="#D8262C" stroke-width="6" stroke-linecap="round" fill="none"/>
+          <circle cx="88.5" cy="15" r="4" fill="#fff"/>
+          <circle cx="67" cy="23" r="8" fill="#F2C9A6"/>
+          <path d="M59 25 Q60 39 67 40 Q75 39 76 25 Q71 30 67 30 Q63 30 59 25 Z" fill="#fff"/>
+          <path d="M59 19 Q63 4 77 7 L86 17 Q74 12 60 19 Z" fill="#D8262C"/>
+          <rect x="58" y="16" width="20" height="5" rx="2.5" fill="#fff"/>
+          <circle cx="87" cy="18" r="3" fill="#fff"/>
+          <path d="M16 48 H100 Q114 48 120 30 Q122 23 129 25 Q127 36 121 50 Q111 72 86 72 H32 Q16 72 16 56 Z" fill="#B71C1C"/>
+          <path d="M18 50 H101 Q113 50 119 33" stroke="#F4C542" stroke-width="2" fill="none"/>
+          <path d="M30 72 L28 82 M98 72 L100 82" stroke="#F4C542" stroke-width="2.6"/>
+          <path d="M14 84 H108 Q124 84 128 70" stroke="#F4C542" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+        </svg>
+      </div></div>
+      <svg class="xm-holly" viewBox="0 0 170 110" aria-hidden="true">
+        <defs><path id="xmLeaf" d="M0,0 L9,-8 L12,-2 L22,-13 L26,-5 L38,-16 L41,-6 L54,-13 L54,-3 L72,0 L54,3 L54,13 L41,6 L38,16 L26,5 L22,13 L12,2 L9,8 Z"/></defs>
+        <g fill="#2E8B47" stroke="#1C5A2E" stroke-width="1.4" stroke-linejoin="round">
+          <use href="#xmLeaf" transform="translate(84 62) rotate(-148) scale(1.05)"/>
+          <use href="#xmLeaf" transform="translate(86 62) rotate(-32) scale(1.05)"/>
+          <use href="#xmLeaf" transform="translate(85 64) rotate(-92) scale(0.8)" fill="#26773C"/>
+        </g>
+        <g stroke="#1C5A2E" stroke-width="1.2" opacity=".55" fill="none">
+          <path d="M84 62 L26 26"/><path d="M86 62 L146 26"/>
+        </g>
+        <circle cx="75" cy="66" r="11" fill="#D8262C"/><circle cx="95" cy="64" r="11" fill="#E8322B"/><circle cx="85" cy="80" r="11" fill="#C91F26"/>
+        <circle cx="71" cy="62" r="3.2" fill="#fff" opacity=".5"/><circle cx="91" cy="60" r="3.2" fill="#fff" opacity=".5"/><circle cx="81" cy="76" r="3.2" fill="#fff" opacity=".45"/>
+      </svg>
       <div class="hero-media" aria-hidden="true">
         <img src="images/drone.JPG" alt="" class="hero-img hero-img--aerial" fetchpriority="high">
         <div class="hero-scrim"></div>
@@ -434,19 +497,60 @@
       </div>
 
       <div class="hero-content">
-        <p class="hero-eyebrow">Stoke-on-Trent</p>
-        <h1 class="hero-title">Northwood Stadium.<br><span class="ptw-word ptw-1">Home of Sport</span> <span class="ptw-word ptw-2">and Community.</span></h1>
-        <p class="hero-sub">Gym, Track, Football, &amp; Indoor.  Staffordshire's home for All Sports</p>
+        <p class="hero-eyebrow">Season’s greetings from Stoke-on-Trent</p>
+        <h1 class="hero-title"><span class="ptw-word ptw-1">Christmas at</span><br><span class="ptw-word ptw-2 xm-gold">Northwood.</span></h1>
+        <p class="hero-sub">Keep moving through the festive season. Christmas Track Social, festive opening hours and January memberships, all bookable online.</p>
         <div class="hero-actions">
           <a href="https://pitchbooking.com/partners/NORTHWOODCOMMUNITYSPORTS%20" class="btn btn-primary">Book a Facility</a>
-          <a href="https://secure.ashbournemanagement.co.uk/signupUK/index.aspx?fn=GREP6" class="btn btn-ghost">View Memberships</a>
-          <a href="#activities" class="btn btn-black">Book an Activity</a>
+          <a href="christmas-hours.html" class="btn btn-ghost">Festive Opening Hours</a>
         </div>
       </div>
 
       <a href="#offer" class="hero-scroll" aria-label="Scroll to next section">
         <span></span>
       </a>
+    </section>
+
+    <!-- ============ CHRISTMAS 2026: FESTIVE AT NORTHWOOD (temporary) ============ -->
+    <section class="section xm-festive" id="festive">
+      <div class="section-inner">
+        <div class="xm-festive-head">
+          <div>
+            <p class="section-eyebrow">This December</p>
+            <h2 class="section-title">Festive at Northwood</h2>
+          </div>
+          <a href="#activities" class="xm-link">View what’s on →</a>
+        </div>
+        <div class="xm-cards">
+          <a href="tracksocial.html" class="xm-card">
+            <img src="images/group.jpg" alt="Runners at a Northwood Track Social in front of the grandstand" loading="lazy">
+            <div class="xm-card-body">
+              <p class="xm-card-kicker">Christmas Track Social</p>
+              <h3>Jingle All the Laps</h3>
+              <p>Santa hats or Christmas jumpers. Bar open with festive and hot drinks.</p>
+              <span class="xm-link">Register free →</span>
+            </div>
+          </a>
+          <a href="christmas-hours.html" class="xm-card">
+            <img src="images/aerial.jpg" alt="Aerial view of Northwood Stadium" loading="lazy">
+            <div class="xm-card-body">
+              <p class="xm-card-kicker">Festive opening hours</p>
+              <h3>Plan Your Christmas</h3>
+              <p>See when we’re open, closed and on reduced hours from 21 Dec to 2 Jan.</p>
+              <span class="xm-link">See all hours →</span>
+            </div>
+          </a>
+          <a href="gym.html#memberships" class="xm-card">
+            <img src="images/runners.jpg" alt="Runners warming up on the Northwood track" loading="lazy">
+            <div class="xm-card-body">
+              <p class="xm-card-kicker">New year, new you</p>
+              <h3>Start January Strong</h3>
+              <p>Gym and track memberships, ready for your 2027 goals.</p>
+              <span class="xm-link">View memberships →</span>
+            </div>
+          </a>
+        </div>
+      </div>
     </section>
 
     <!-- ============ WHAT'S ON OFFER (overview) ============ -->
@@ -1477,6 +1581,8 @@
   </script>
 
   <script src="script.js"></script>
+  <!-- CHRISTMAS 2026 (temporary) -->
+  <script src="christmas.js" defer></script>
   <!-- Keyboard access for popups (focus in, Tab stays inside, Escape closes) -->
   <script src="dialogs.js" defer></script>
   <script src="tournament-live.js" defer></script>

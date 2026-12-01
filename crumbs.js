@@ -46,6 +46,7 @@
     "terms.html":              { trail: [HOME], name: "Terms & Conditions", tone: "light" },
     "privacy.html":            { trail: [HOME], name: "Privacy Policy", tone: "light" },
     "refunds.html":            { trail: [HOME], name: "Refund Policy", tone: "light" },
+    "christmas-hours.html":    { trail: [HOME], name: "Christmas Opening Hours", tone: "dark" }, // CHRISTMAS 2026 (temporary)
     "conditions-of-hire.html": { trail: [HOME], name: "Conditions of Hire", tone: "dark" }
   };
 
