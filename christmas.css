@@ -122,6 +122,49 @@
 @keyframes xmBob { from { transform: translateY(-3px) rotate(-1deg); } to { transform: translateY(3px) rotate(1deg); } }
 @media (max-width: 700px) { .xm-sleigh { width: min(82vw, 340px); animation-duration: 22s; } .xm-sleigh > div { animation-duration: 22s; } }
 
+/* Sparkle trail: christmas.js drops gold sparkles along the sleigh's trail
+   (between the two invisible .xm-tail markers) as it flies; each one drifts
+   down, fades and is removed. */
+.xm-sleigh > div { position: relative; }
+.xm-tail { position: absolute; width: 1px; height: 1px; pointer-events: none; }
+.xm-tail-a { left: 3%; top: 42%; }   /* far end of the gold trail */
+.xm-tail-b { left: 34%; top: 56%; }  /* under the sleigh */
+.xm-sparkles { position: absolute; inset: 0; z-index: 1; pointer-events: none; overflow: hidden; }
+.xm-spark {
+  position: absolute; width: var(--s); height: var(--s); margin: calc(var(--s) / -2) 0 0 calc(var(--s) / -2); border-radius: 50%;
+  background: radial-gradient(circle, #fff 0 25%, #FFE08A 45%, rgba(244,197,66,0) 72%);
+  box-shadow: 0 0 calc(var(--s) * 1.2) rgba(255,214,120,0.75);
+  animation: xmSpark var(--t) ease-out forwards;
+}
+.xm-spark.is-star {
+  border-radius: 0; background: #FFF6D6; box-shadow: none; filter: drop-shadow(0 0 4px rgba(255,214,120,0.9));
+  clip-path: polygon(50% 0, 61% 39%, 100% 50%, 61% 61%, 50% 100%, 39% 61%, 0 50%, 39% 39%);
+}
+@keyframes xmSpark {
+  0%   { opacity: 0; transform: translate(0, 0) scale(0.4) rotate(0deg); }
+  15%  { opacity: 1; transform: translate(calc(var(--dx) * 0.15), calc(var(--dy) * 0.15)) scale(1) rotate(30deg); }
+  100% { opacity: 0; transform: translate(var(--dx), var(--dy)) scale(0.2) rotate(140deg); }
+}
+
+/* Moon: top-right of the hero, on the sleigh's path, so it flies across it.
+   Above the photo, behind the sleigh. */
+.xm-moon {
+  position: absolute; z-index: 1; pointer-events: none; right: 11%; top: 21%;
+  width: clamp(130px, 13vw, 190px); aspect-ratio: 1; border-radius: 50%;
+  background: radial-gradient(circle at 38% 35%, #FFFDF3 0%, #FFF3D2 42%, #EEDDAE 78%, #E2CC94 100%);
+  box-shadow: 0 0 40px 8px rgba(255,244,210,0.45), 0 0 120px 40px rgba(255,236,190,0.18), inset -10px -12px 24px rgba(160,130,70,0.25);
+  opacity: 0.95;
+}
+.xm-moon::after { /* soft craters */
+  content: ""; position: absolute; inset: 0; border-radius: 50%;
+  background:
+    radial-gradient(circle at 63% 58%, rgba(190,160,100,0.30) 0 9%, transparent 10.5%),
+    radial-gradient(circle at 34% 68%, rgba(190,160,100,0.22) 0 6%, transparent 7.5%),
+    radial-gradient(circle at 70% 30%, rgba(190,160,100,0.20) 0 5%, transparent 6.5%),
+    radial-gradient(circle at 45% 42%, rgba(190,160,100,0.14) 0 4%, transparent 5.5%);
+}
+@media (max-width: 700px) { .xm-moon { width: 84px; right: 18px; top: 268px; } }
+
 /* ── Falling snow (whole page) ────────────────────────────────── */
 .xm-snow { position: fixed; inset: 0; z-index: 40; pointer-events: none; overflow: hidden; }
 .xm-snow i {
@@ -225,6 +268,6 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .xm-snow, .xm-sleigh { display: none; }
+  .xm-snow, .xm-sleigh, .xm-sparkles { display: none; }
   .xm-bulb { animation: none; }
 }
