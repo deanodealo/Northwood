@@ -237,8 +237,10 @@
 
   function initTrackSocial(results) {
     var activities = results[0] || [], doc = results[1] || {};
+    // The normal page has a "next event" block; the Christmas special page
+    // (Dec 2026) doesn't, but its Register buttons still need the link.
     var block = document.querySelector("#next .ts-next");
-    if (!block) return;
+    if (!block && !document.querySelector("[data-ts-register]")) return;
     // No active Track Social (or no upcoming date) shows the "coming soon"
     // version, with contact details, rather than an old event.
     var tsActs = activities.filter(function (a) { return a.status === "active" && pageOf(a) === "tracksocial.html"; });
@@ -251,6 +253,7 @@
     });
 
     var url = next ? "activitybooking.html?activity=" + encodeURIComponent(nextAct.id) : "";
+    if (block) {
     var soon = block.querySelector("[data-ts-soon]");
     if (soon) soon.hidden = !!next;
     var dateEl = block.querySelector(".ts-date");
@@ -312,6 +315,7 @@
       title.textContent = "Next date coming soon";
       row(rows.guest, ""); row(rows.activities, ""); row(rows.partners, "");
     }
+    } // end of the "next event" block
 
     // Register buttons (hero, next event, Get Involved) open the booking
     // page on the Track Social tab, where people register for free.
@@ -320,12 +324,17 @@
       a.removeAttribute("target");
       if (url) {
         a.href = url; a.hidden = false;
+      } else if (a.hasAttribute("data-ts-fallback")) {
+        a.href = a.getAttribute("data-ts-fallback");  // Christmas page: booking page
       } else if (where === "next") {
         a.hidden = true;             // nothing to register for yet
       } else {
         a.href = "#next";
       }
     });
+    // tracksocial.html#register (e.g. the homepage's "Register Free") goes
+    // straight to registration once we know the date.
+    if (url && location.hash === "#register") location.replace(url);
   }
 
   /* ── Gym: fitness class timetable (pageContent/gymClasses) ──── */

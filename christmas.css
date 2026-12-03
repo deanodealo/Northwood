@@ -181,6 +181,51 @@
 .xm-sign .heart { color: var(--xm-red); }
 .xm-actions { display: flex; justify-content: center; flex-wrap: wrap; gap: 14px; margin-top: 26px; }
 
+/* ── Christmas Track Social, 21 Dec (homepage button + banner) ──
+   Temporary within the temporary: remove these and their markup in
+   index.html on 22 December, once the event has been. */
+.xm-ts-btn {
+  position: relative; display: inline-flex; align-items: center; gap: 10px;
+  background: #C00BBE; color: #fff; text-decoration: none; border-radius: 6px; padding: 12px 22px;
+  font-family: var(--f-display); font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px; font-size: 18px;
+  box-shadow: 0 0 22px rgba(255,43,245,0.55); transition: transform .2s ease, box-shadow .2s ease, background .2s ease;
+}
+.xm-ts-btn:hover, .xm-ts-btn:focus-visible { background: #D60FD3; transform: translateY(-2px); box-shadow: 0 0 34px rgba(255,43,245,0.85); outline: none; }
+.xm-ts-chip { background: #fff; color: #C00BBE; border-radius: 4px; padding: 3px 8px; font-size: 13px; letter-spacing: 1px; }
+.xm-ts-hat { position: absolute; left: -14px; top: -22px; width: 38px; transform: rotate(-16deg); pointer-events: none; filter: drop-shadow(0 2px 3px rgba(0,0,0,0.4)); }
+@media (max-width: 700px) {
+  .xm-ts-btn { width: 100%; justify-content: center; font-size: 16px; }
+}
+
+.xm-ts-banner { position: relative; overflow: hidden; color: #fff; padding: 58px var(--pad) 40px;
+  background: radial-gradient(ellipse 50% 90% at 15% 60%, rgba(192,11,190,0.28), transparent 70%),
+              linear-gradient(90deg, #160A1A 0%, #1C0F21 55%, rgba(28,15,33,0.92) 100%), #160A1A; }
+.xm-ts-banner .xm-lights { top: 0; }
+.xm-ts-banner-inner { position: relative; z-index: 2; max-width: var(--max-w); margin: 0 auto; display: flex; align-items: center; gap: 30px; }
+.xm-ts-logo { position: relative; flex: 0 0 auto; display: block; }
+.xm-ts-logo img { width: 150px; height: auto; display: block; filter: drop-shadow(0 0 16px rgba(255,43,245,0.6)); }
+.xm-ts-logo .xm-ts-hat { left: -12px; top: -18px; width: 40px; }
+.xm-ts-copy { flex: 1; min-width: 0; }
+.xm-ts-eyebrow { color: var(--xm-gold); font-weight: 700; font-size: 12px; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 8px; }
+.xm-ts-title { font-family: var(--f-display); font-weight: 800; text-transform: uppercase; font-size: clamp(30px, 3.6vw, 46px); line-height: 1; }
+.xm-ts-title span { color: var(--xm-gold); }
+.xm-ts-actions { display: flex; gap: 12px; flex: 0 0 auto; }
+.xm-ts-reg, .xm-ts-more { display: inline-flex; align-items: center; justify-content: center; border-radius: 6px; padding: 13px 22px; text-decoration: none;
+  font-family: var(--f-display); font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px; font-size: 16px; }
+.xm-ts-reg { background: #C00BBE; color: #fff; box-shadow: 0 0 20px rgba(255,43,245,0.5); }
+.xm-ts-reg:hover { background: #D60FD3; }
+.xm-ts-more { border: 2px solid rgba(255,255,255,0.8); color: #fff; }
+.xm-ts-more:hover { background: rgba(255,255,255,0.1); }
+@media (max-width: 900px) {
+  .xm-ts-banner { padding: 56px var(--pad) 30px; }
+  .xm-ts-banner-inner { flex-wrap: wrap; gap: 16px 18px; }
+  .xm-ts-logo img { width: 104px; }
+  .xm-ts-copy { flex: 1 1 160px; }
+  .xm-ts-actions { flex: 1 1 100%; }
+  .xm-ts-reg { flex: 1; }
+  .xm-ts-more { display: none; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .xm-snow, .xm-sleigh { display: none; }
   .xm-bulb { animation: none; }

@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Northwood Stadium//Track Social//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Europe/London
+BEGIN:STANDARD
+DTSTART:19701025T020000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0000
+TZNAME:GMT
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700329T010000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+TZOFFSETFROM:+0000
+TZOFFSETTO:+0100
+TZNAME:BST
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:christmas-track-social-2026@northwoodstadium.co.uk
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/London:20261221T183000
+DTEND;TZID=Europe/London:20261221T203000
+SUMMARY:Christmas Track Social
+LOCATION:Northwood Stadium\, Keelings Road\, Northwood\, Stoke-on-Trent ST1 6PA
+DESCRIPTION:Free and festive Track Social. Meet at the grandstand\, in front of the track. Santa hats and Christmas jumpers welcome. Register at https://northwoodstadium.co.uk/tracksocial.html
+URL:https://northwoodstadium.co.uk/tracksocial.html
+END:VEVENT
+END:VCALENDAR

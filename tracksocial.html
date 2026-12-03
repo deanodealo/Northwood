@@ -3,15 +3,15 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Track Social: Free Running Events in Stoke-on-Trent | Northwood Stadium</title>
-  <meta name="description" content="Free monthly running events at Northwood Stadium, Stoke-on-Trent, on the last Monday of the month. All abilities welcome, with music and food.">
+  <title>Christmas Track Social, Mon 21 Dec: Free Running Event in Stoke-on-Trent | Northwood Stadium</title>
+  <meta name="description" content="Christmas Track Social at Northwood Stadium, Monday 21 December, 6:30–8:30pm. Free, festive and open to every pace. Santa hats and Christmas jumpers welcome.">
   <link rel="canonical" href="https://northwoodstadium.co.uk/tracksocial.html">
   <!-- Link previews (WhatsApp, Facebook, X, etc.) -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Northwood Stadium">
   <meta property="og:locale" content="en_GB">
-  <meta property="og:title" content="Track Social: Free Running Events in Stoke-on-Trent | Northwood Stadium">
-  <meta property="og:description" content="Free monthly running events at Northwood Stadium, Stoke-on-Trent, on the last Monday of the month. All abilities welcome, with music and food.">
+  <meta property="og:title" content="Christmas Track Social, Mon 21 Dec | Northwood Stadium">
+  <meta property="og:description" content="Christmas Track Social at Northwood Stadium, Monday 21 December, 6:30–8:30pm. Free, festive and open to every pace. Santa hats and Christmas jumpers welcome.">
   <meta property="og:url" content="https://northwoodstadium.co.uk/tracksocial.html">
   <meta property="og:image" content="https://northwoodstadium.co.uk/images/group.jpg">
   <meta name="twitter:card" content="summary_large_image">
@@ -248,11 +248,171 @@
       .btn-pink { width: 100%; }
     }
     @media (max-width: 560px) { .ts-gallery { grid-template-columns: 1fr; } .ts-gallery figure:first-child { aspect-ratio: 4 / 3; } }
+
+    /* ═══════════════════════════════════════════════════════════
+       CHRISTMAS TRACK SOCIAL, MON 21 DEC 2026 (temporary).
+       Goes with the Christmas page markup; comes out with it on 22 Dec.
+       ═══════════════════════════════════════════════════════════ */
+    body[data-live-page="tracksocial"] { background: #121014; }
+    .xts-wrap { max-width: var(--max-w); margin: 0 auto; }
+    .xts-band { background: #141116; color: #fff; padding: 80px var(--pad); }
+    .xts-band.is-alt { background: #1B171D; }
+    .xts-eyebrow { color: #F4C542; font-weight: 700; font-size: 13px; letter-spacing: 2.5px; text-transform: uppercase; margin-bottom: 14px; }
+    .xts-h2 { font-family: var(--f-display); font-weight: 800; text-transform: uppercase; font-size: clamp(36px, 4.6vw, 58px); line-height: 0.98; margin-bottom: 22px; }
+    .xts-h2 .is-red { color: #E8322B; }
+    .xts-h2 .is-gold { color: #F4C542; }
+    .xts-h2 .is-pink { color: var(--ts-pink-hot); text-shadow: 0 0 24px rgba(255,43,245,0.4); }
+    .xts-text { color: rgba(255,255,255,0.78); font-size: 16px; line-height: 1.65; max-width: 560px; }
+    .xts-text a { color: #fff; font-weight: 600; }
+    .xts-hat { position: absolute; width: 62px; transform: rotate(-16deg); pointer-events: none; z-index: 3; filter: drop-shadow(0 3px 6px rgba(0,0,0,0.4)); }
+
+    /* Buttons */
+    .xts-actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 30px; }
+    .xts-actions.is-center { justify-content: center; }
+    .xts-hero .btn-pink, .xts-final .btn-pink, .xts-card .btn-pink { box-shadow: 0 0 22px rgba(255,43,245,0.45); }
+    .xts-btn-ghost { display: inline-flex; align-items: center; justify-content: center; border: 2px solid rgba(255,255,255,0.75); color: #fff;
+      font-family: var(--f-display); font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px; font-size: 16px; padding: 14px 24px; border-radius: 6px;
+      text-decoration: none; transition: background .2s, border-color .2s; }
+    .xts-btn-ghost:hover { background: rgba(255,255,255,0.1); border-color: #fff; }
+
+    /* Hero */
+    .xts-hero { position: relative; overflow: hidden; background: #120B16; color: #fff; padding: calc(var(--header-h) + 90px) var(--pad) 90px; }
+    .xts-hero-media { position: absolute; inset: 0; }
+    .xts-hero-media img { width: 100%; height: 100%; object-fit: cover; object-position: center 55%; opacity: 0.55; filter: saturate(0.8) brightness(0.8); }
+    .xts-hero-media::after { content: ""; position: absolute; inset: 0;
+      background: linear-gradient(90deg, rgba(22,8,26,0.92) 0%, rgba(40,10,48,0.7) 50%, rgba(22,8,26,0.45) 100%),
+                  radial-gradient(ellipse 60% 70% at 20% 40%, rgba(192,11,190,0.25), transparent 70%),
+                  linear-gradient(180deg, rgba(18,16,20,0) 70%, #121014 100%); }
+    .xts-hero-inner { position: relative; z-index: 2; max-width: var(--max-w); margin: 0 auto; display: grid; grid-template-columns: 1.25fr 0.85fr; gap: 56px; align-items: center; }
+    .xts-pill { display: table; background: #E8322B; color: #fff; font-weight: 700; font-size: 12px; letter-spacing: 2px; text-transform: uppercase; padding: 7px 14px; border-radius: 4px; margin-bottom: 22px; }
+    .xts-logo-wrap { position: relative; display: block; width: fit-content; margin: 8px 0 14px; }
+    .xts-logo { width: clamp(180px, 22vw, 260px); height: auto; display: block; filter: drop-shadow(0 0 18px rgba(255,43,245,0.55)); }
+    .xts-logo-wrap .xts-hat { left: -18px; top: -26px; }
+    .xts-title { font-family: var(--f-display); font-weight: 800; text-transform: uppercase; font-size: clamp(48px, 7vw, 96px); line-height: 0.95; margin-bottom: 22px; }
+    .xts-title span { display: block; color: #F4C542; }
+    .xts-lead { color: rgba(255,255,255,0.85); font-size: 17px; line-height: 1.6; max-width: 540px; }
+
+    /* Event card */
+    .xts-card { position: relative; background: rgba(20,12,24,0.82); backdrop-filter: blur(6px); border: 2px solid var(--ts-pink-hot);
+      box-shadow: 0 0 34px rgba(255,43,245,0.35); border-radius: 16px; padding: 28px; }
+    .xts-card > .xts-hat { right: -20px; top: -30px; left: auto; transform: rotate(14deg); }
+    .xts-card-head { display: flex; gap: 16px; align-items: center; margin-bottom: 22px; }
+    .xts-cal { flex: 0 0 auto; width: 62px; border-radius: 10px; overflow: hidden; text-align: center; background: #fff; box-shadow: 0 4px 14px rgba(0,0,0,0.35); }
+    .xts-cal span { display: block; background: #E8322B; color: #fff; font-size: 11px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; padding: 4px 0; }
+    .xts-cal b { display: block; color: #111; font-family: var(--f-display); font-weight: 800; font-size: 34px; line-height: 1.15; }
+    .xts-card h2 { font-family: var(--f-display); font-weight: 800; text-transform: uppercase; font-size: 28px; line-height: 1; margin-bottom: 4px; }
+    .xts-card-head p { color: rgba(255,255,255,0.7); font-size: 14px; }
+    .xts-facts { display: grid; gap: 14px; margin: 0 0 24px; }
+    .xts-facts > div { padding-left: 14px; border-left: 3px solid var(--ts-pink-hot); }
+    .xts-facts dt { font-size: 11px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: rgba(255,255,255,0.55); }
+    .xts-facts dd { margin: 2px 0 0; font-weight: 600; font-size: 16px; }
+    .xts-card-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .xts-card-actions .btn-pink, .xts-card-actions .xts-btn-ghost { font-size: 14px; padding: 12px 18px; }
+
+    /* Heads up */
+    .xts-headsup { background: #E8322B; color: #fff; padding: 18px var(--pad); }
+    .xts-headsup-inner { max-width: var(--max-w); margin: 0 auto; display: flex; align-items: center; gap: 18px; }
+    .xts-headsup-tag { flex: 0 0 auto; background: #fff; color: #E8322B; font-family: var(--f-display); font-weight: 800; text-transform: uppercase; letter-spacing: 1px;
+      font-size: 15px; padding: 5px 12px; border-radius: 4px; }
+    .xts-headsup p { font-size: 16px; line-height: 1.5; }
+
+    /* Tiles */
+    .xts-band:has(.xts-tiles) { padding-top: 48px; padding-bottom: 48px; }
+    .xts-tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+    .xts-tile { display: flex; align-items: center; gap: 14px; border-radius: 12px; padding: 20px 18px; min-height: 92px; }
+    .xts-tile b { display: block; font-family: var(--f-display); font-weight: 800; text-transform: uppercase; font-size: 21px; line-height: 1.05; }
+    .xts-tile span:not(.xts-ico) { display: block; font-size: 13px; opacity: 0.85; margin-top: 3px; }
+    .xts-ico { flex: 0 0 44px; width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; font-size: 20px; font-weight: 800; background: rgba(255,255,255,0.15); }
+    .xts-tile.is-pink { background: #1F1022; border: 2px solid var(--ts-pink-hot); box-shadow: 0 0 20px rgba(255,43,245,0.25); }
+    .xts-tile.is-pink .xts-ico { background: var(--ts-pink); font-size: 15px; }
+    .xts-tile.is-red { background: #D8262C; }
+    .xts-tile.is-dark { background: #2A2427; }
+    .xts-tile.is-green { background: #23874A; }
+
+    /* Dress the part */
+    .xts-split { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
+    .xts-tips { list-style: none; padding: 0; margin: 24px 0 0; counter-reset: tip; display: grid; gap: 12px; max-width: 540px; }
+    .xts-tips li { counter-increment: tip; position: relative; padding-left: 38px; color: rgba(255,255,255,0.8); line-height: 1.55; }
+    .xts-tips li::before { content: counter(tip, decimal-leading-zero); position: absolute; left: 0; top: 0; color: #F4C542; font-weight: 800; }
+    .xts-tips b { color: #fff; }
+    .xts-photo { position: relative; margin: 0; }
+    .xts-photo img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 14px; border: 2px solid var(--ts-pink-hot); box-shadow: 0 0 30px rgba(255,43,245,0.3); display: block; }
+    .xts-photo .xts-hat { right: -22px; top: -34px; transform: rotate(14deg); width: 74px; }
+
+    /* Steps */
+    .xts-steps { list-style: none; padding: 0; margin: 34px 0 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .xts-steps li { background: #141116; border-radius: 12px; border-top: 4px solid var(--s); padding: 22px 22px 24px; }
+    .xts-steps span { display: block; color: rgba(255,255,255,0.5); font-weight: 700; font-size: 13px; margin-bottom: 8px; }
+    .xts-steps b { display: block; font-family: var(--f-display); font-weight: 800; text-transform: uppercase; font-size: 24px; line-height: 1.05; margin-bottom: 6px; }
+    .xts-steps p { color: rgba(255,255,255,0.7); font-size: 14px; line-height: 1.5; }
+
+    /* One last lap */
+    .xts-head-row { display: flex; justify-content: space-between; align-items: flex-end; gap: 30px; flex-wrap: wrap; margin-bottom: 30px; }
+    .xts-head-row .xts-h2 { margin-bottom: 0; }
+    .xts-head-note { max-width: 420px; }
+    .xts-gallery { display: grid; grid-template-columns: 2fr 1fr 1fr; grid-template-rows: 180px 180px; gap: 12px; }
+    .xts-gallery figure { margin: 0; border-radius: 12px; overflow: hidden; }
+    .xts-gallery figure.big { grid-row: span 2; }
+    .xts-gallery img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .xts-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 18px; }
+    .xts-stats > div { border: 2px solid rgba(255,43,245,0.55); border-radius: 12px; padding: 18px 20px; background: rgba(192,11,190,0.08); }
+    .xts-stats b { display: block; font-family: var(--f-display); font-weight: 800; font-size: 40px; line-height: 1; color: #F4C542; text-transform: uppercase; }
+    .xts-stats span { display: block; color: rgba(255,255,255,0.7); font-size: 13px; margin-top: 6px; }
+    .xts-clubs { margin-top: 18px; color: rgba(255,255,255,0.7); font-size: 14px; line-height: 1.6; }
+    .xts-clubs b { color: #fff; }
+
+    /* FAQs */
+    .xts-faq { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 56px; align-items: start; }
+    .xts-faq-list { display: grid; gap: 12px; }
+    .xts-faq-list details { background: #141116; border: 1px solid rgba(255,255,255,0.1); border-radius: 10px; padding: 0 20px; }
+    .xts-faq-list summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 14px; padding: 18px 0;
+      font-family: var(--f-display); font-weight: 800; text-transform: uppercase; font-size: 19px; }
+    .xts-faq-list summary::-webkit-details-marker { display: none; }
+    .xts-faq-list summary::after { content: "+"; color: var(--ts-pink-hot); font-size: 24px; line-height: 1; }
+    .xts-faq-list details[open] summary::after { content: "–"; }
+    .xts-faq-list details p { color: rgba(255,255,255,0.75); line-height: 1.6; padding-bottom: 18px; font-size: 15px; }
+
+    /* See you on the track */
+    .xts-final { position: relative; overflow: hidden; text-align: center; color: #fff; padding: 110px var(--pad) 90px;
+      background: radial-gradient(ellipse 60% 70% at 50% 100%, rgba(192,11,190,0.35), transparent 70%), #120B16; }
+    .xts-final-lights { position: absolute; left: 0; right: 0; top: 10px; height: 46px; pointer-events: none; overflow: hidden; }
+    .xts-final .xts-eyebrow { color: var(--ts-pink-hot); }
+    .xts-final-title { font-family: var(--f-display); font-weight: 800; text-transform: uppercase; font-size: clamp(46px, 7vw, 92px); line-height: 0.95; }
+    .xts-final-title span { display: block; color: #F4C542; }
+    .xts-next { margin-top: 26px; color: rgba(255,255,255,0.7); font-size: 14px; }
+    .xts-next a { color: #fff; font-weight: 600; }
+
+    @media (max-width: 1000px) {
+      .xts-hero-inner, .xts-split, .xts-faq { grid-template-columns: 1fr; gap: 40px; }
+      .xts-tiles, .xts-stats { grid-template-columns: repeat(2, 1fr); }
+      .xts-steps { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 640px) {
+      .xts-hero { padding-top: calc(var(--header-h) + 70px); padding-bottom: 64px; }
+      .xts-band { padding: 60px var(--pad); }
+      .xts-tiles, .xts-steps { grid-template-columns: 1fr; }
+      .xts-gallery { grid-template-columns: 1fr 1fr; grid-template-rows: 200px 120px 120px; }
+      .xts-gallery figure.big { grid-column: span 2; grid-row: auto; }
+      .xts-headsup-inner { flex-direction: column; align-items: flex-start; gap: 8px; }
+      .xts-hat { width: 48px; }
+      .xts-card > .xts-hat { right: -8px; top: -24px; }
+      .xts-photo .xts-hat { right: -6px; top: -24px; width: 56px; }
+      .xts-actions .btn-pink, .xts-actions .xts-btn-ghost { flex: 1 1 100%; }
+    }
   </style>
   <!-- Add to Home Screen popup + "Get the App" links -->
   <script src="add-to-home.js" defer></script>
   <!-- Breadcrumb + Back link under the header -->
   <script src="crumbs.js" defer></script>
+  <!-- Christmas Track Social event details for Google (temporary, Dec 2026) -->
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"SportsEvent","name":"Christmas Track Social at Northwood Stadium",
+   "description":"Free festive community running event for all paces. Santa hats and Christmas jumpers welcome.",
+   "startDate":"2026-12-21T18:30:00+00:00","endDate":"2026-12-21T20:30:00+00:00",
+   "eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","eventStatus":"https://schema.org/EventScheduled","isAccessibleForFree":true,
+   "location":{"@type":"Place","name":"Northwood Stadium","address":{"@type":"PostalAddress","streetAddress":"Keelings Road, Northwood","addressLocality":"Stoke-on-Trent","postalCode":"ST1 6PA","addressCountry":"GB"}},
+   "organizer":{"@type":"Organization","name":"Northwood Community Sports","url":"https://northwoodstadium.co.uk/"}}
+  </script>
 </head>
 <body data-live-page="tracksocial">
 
@@ -307,254 +467,162 @@
 
 
   <main id="top">
+    <!-- =====================================================================
+         CHRISTMAS TRACK SOCIAL, MON 21 DEC 2026 (temporary).
+         On 22 Dec put tracksocial.html back to its version from before this
+         change (git history), and delete track-social-christmas.ics.
+         Register buttons get their link from the next Track Social date in
+         Manage Activities (live-content.js), so 21 Dec must be set up there.
+         ===================================================================== -->
 
-    <!-- ============ 1. HERO ============ -->
-    <section class="ts-hero">
-      <div class="ts-hero-media" aria-hidden="true"><img src="images/group.jpg" alt="" fetchpriority="high"></div>
-      <div class="track-graphic ts-track" aria-hidden="true"></div>
-      <div class="ts-hero-inner">
-        <img src="images/track-social-logo.png" alt="Track Social" class="ts-logo">
-        <p class="ts-tagline">Stoke Runs Here.</p>
-        <h1>One Track. <span>One Community.</span></h1>
-        <p class="ts-hero-sub">Free monthly running events bringing Stoke-on-Trent together.</p>
-        <div class="ts-hero-actions">
-          <!-- REGISTER LINK: set by staff on page-content.html -->
-          <a href="#next" class="btn-pink" data-ts-register="hero">Register for Free</a>
-          <a href="#what" class="btn-outline-light">What Is Track Social?</a>
-        </div>
-      </div>
-      <div class="ts-facts">
-        <div class="ts-fact"><b>Free</b><span>Always free to take part</span></div>
-        <div class="ts-fact"><b>Monthly</b><span>Last Monday of every month</span></div>
-        <div class="ts-fact"><b>All abilities</b><span>Walk, jog or race it</span></div>
-        <div class="ts-fact"><b>Food · Drinks · Music</b><span>Stay for the social after</span></div>
-      </div>
-    </section>
-
-    <!-- ============ 2. WHAT IS TRACK SOCIAL? ============ -->
-    <section class="section" id="what">
-      <div class="section-inner ts-what">
-        <div class="ts-copy">
-          <p class="ts-eyebrow">— What Is Track Social?</p>
-          <h2 class="section-title">More Than a Run</h2>
-          <p>Track Socials are <strong>free monthly community running events</strong> held at Northwood Stadium on the <strong>last Monday of every month</strong>.</p>
-          <p>Each one brings together local running clubs, people of all abilities, independent businesses and the wider community through running, music, food and good company.</p>
-          <p class="ts-pull">It's not about how fast you go. It's about turning up.</p>
-          <p>We run Track Socials to remove the barriers that stop people getting active, help newcomers build confidence, and create a space where people can connect, whether it's their first lap or their hundredth.</p>
-          <ul class="ts-mix"><li>Running clubs</li><li>First-timers</li><li>All abilities</li><li>Local businesses</li><li>Music</li><li>Food &amp; drinks</li></ul>
-        </div>
-        <div class="ts-gallery">
-          <figure><img src="images/group.jpg" alt="Runners gathered on the Northwood track in front of the grandstand at a Track Social" style="object-position: center 58%;" loading="lazy" decoding="async"></figure>
-          <figure><img src="images/runners.jpg" alt="Runners lining up in two groups on the Northwood track at a Track Social" style="object-position: center 60%;" loading="lazy" decoding="async"></figure>
-          <figure><img src="images/social.jpg" alt="Runners gathering at a drinks stand on the track after a Track Social run" style="object-position: 45% 40%;" loading="lazy" decoding="async"></figure>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ 3. WHAT TO EXPECT ============ -->
-    <section class="section ts-section ts-dark" id="expect">
-      <div class="section-inner">
-        <p class="ts-eyebrow">— What to Expect</p>
-        <h2 class="section-title">How a Track Social Works</h2>
-        <p class="lede">Every Track Social follows the same easy format, so you'll know exactly what you're turning up to.</p>
-        <ul class="ts-expect">
-          <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="7" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M15 20c0-2.2 1-4 3-4.5 1.5.3 3 1.8 3 4.5"/></svg>
-            <h3>Group Warm-Up</h3>
-            <p>A welcoming warm-up led by that month's guest running club.</p>
-          </li>
-          <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="7"/><rect x="7" y="9" width="10" height="6" rx="3"/></svg>
-            <h3>Track Session</h3>
-            <p>An inclusive interval session on the track, set up so every ability can join in.</p>
-          </li>
-          <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18"/><path d="M5 8l7 4 7-4"/><path d="M5 16l7-4 7 4"/></svg>
-            <h3>Cool-Down</h3>
-            <p>We finish together with a group cool-down.</p>
-          </li>
-          <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
-            <h3>Music &amp; Entertainment</h3>
-            <p>Live DJs and a lively atmosphere from start to finish.</p>
-          </li>
-          <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 8h1a4 4 0 0 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4z"/><path d="M6 2v3M10 2v3M14 2v3"/></svg>
-            <h3>Food &amp; Refreshments</h3>
-            <p>Local food and drink vendors, plus refreshments from our event partners.</p>
-          </li>
-          <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
-            <h3>Community &amp; Connection</h3>
-            <p>Meet new people, find a running club that suits you, and stay for the social.</p>
-          </li>
-        </ul>
-        <p class="ts-motto">No pressure. No judgement. <span>Just running together.</span></p>
-      </div>
-    </section>
-
-    <!-- ============ 4. OUR NEXT TRACK SOCIAL ============
-         live-content.js fills this in from the Track Social activity in
-         Manage Activities (date, time, Register) and Page Content (guest
-         club, activities, partners). The "coming soon" text below is what
-         shows when there's no upcoming date, or if that can't load. -->
-    <section class="section ts-section" id="next">
-      <div class="section-inner">
-        <p class="ts-eyebrow">— Our Next Track Social</p>
-        <h2 class="section-title">See You on the Track</h2>
-        <div class="ts-next">
-          <div class="ts-date">
-            <span class="ts-date-day">Every</span>
-            <span class="ts-date-num">Last</span>
-            <span class="ts-date-month">Monday of the month</span>
+    <!-- ============ HERO ============ -->
+    <section class="xts-hero">
+      <div class="xts-hero-media" aria-hidden="true"><img src="images/group.jpg" alt="" fetchpriority="high"></div>
+      <div class="xts-hero-inner">
+        <div class="xts-hero-copy">
+          <p class="xts-pill">Christmas special · Mon 21 Dec</p>
+          <div class="xts-logo-wrap">
+            <svg class="xts-hat" viewBox="0 0 60 48" aria-hidden="true"><path d="M8 38 Q13 9 38 6 Q53 8 54 27 Q46 16 36 18 Q30 26 30 38 Z" fill="#D8262C"/><path d="M14 30 Q20 14 36 11" stroke="#FF6B5E" stroke-width="2" fill="none" opacity=".6"/><rect x="3" y="33" width="36" height="11" rx="5.5" fill="#fff"/><circle cx="54" cy="28" r="6" fill="#fff"/></svg>
+            <img src="images/track-social-logo.png" alt="Track Social" class="xts-logo">
           </div>
-          <div class="ts-next-body">
-            <h3>Next date coming soon</h3>
-            <p class="ts-next-soon" data-ts-soon>We announce each month's date here and on our socials. Questions in the meantime? Email <a href="mailto:info@northwoodstadium.co.uk">info@northwoodstadium.co.uk</a> or call <a href="tel:+447547438786">07547 438786</a>.</p>
-            <dl class="ts-next-list">
-              <div hidden><dt>Guest running club</dt><dd data-live="tsGuest"></dd></div>
-              <div><dt>Entry</dt><dd>Free, all abilities welcome</dd></div>
-              <div hidden><dt>Special activities</dt><dd data-live="tsActivities"></dd></div>
-              <div hidden><dt>Food, drink &amp; fitness partners</dt><dd data-live="tsPartners"></dd></div>
-            </dl>
-            <div class="ts-next-actions">
-              <a href="#" class="btn-pink" data-ts-register="next" hidden>Register for Free</a>
-              <a href="#faq" class="btn-ghost-pink">Questions?</a>
+          <h1 class="xts-title">Rockin’ around <span>the track.</span></h1>
+          <p class="xts-lead">Our Christmas Track Social. Free, festive and open to every pace. Dig out the Santa hat or the Christmas jumper and finish 2026 on the track with us.</p>
+          <div class="xts-actions">
+            <a href="activitybooking.html" class="btn-pink" data-ts-register="hero" data-ts-fallback="activitybooking.html">Register for Free</a>
+            <a href="#night" class="xts-btn-ghost">What’s on the night</a>
+          </div>
+        </div>
+
+        <aside class="xts-card" aria-label="Event details">
+          <svg class="xts-hat" viewBox="0 0 60 48" aria-hidden="true"><path d="M8 38 Q13 9 38 6 Q53 8 54 27 Q46 16 36 18 Q30 26 30 38 Z" fill="#D8262C"/><path d="M14 30 Q20 14 36 11" stroke="#FF6B5E" stroke-width="2" fill="none" opacity=".6"/><rect x="3" y="33" width="36" height="11" rx="5.5" fill="#fff"/><circle cx="54" cy="28" r="6" fill="#fff"/></svg>
+          <div class="xts-card-head">
+            <div class="xts-cal" aria-hidden="true"><span>Dec</span><b>21</b></div>
+            <div>
+              <h2>Christmas Track Social</h2>
+              <p>Monday 21 December 2026</p>
             </div>
-            <p class="ts-next-note">Northwood Stadium, Keelings Road, Stoke-on-Trent ST1 6PA</p>
           </div>
-        </div>
+          <dl class="xts-facts">
+            <div><dt>Time</dt><dd>6:30–8:30pm</dd></div>
+            <div><dt>Meet</dt><dd>The grandstand, in front of the track</dd></div>
+            <div><dt>Entry</dt><dd>Free · all paces · register online</dd></div>
+          </dl>
+          <div class="xts-card-actions">
+            <a href="activitybooking.html" class="btn-pink" data-ts-register="card" data-ts-fallback="activitybooking.html">Register Free</a>
+            <a href="track-social-christmas.ics" class="xts-btn-ghost" download>Add to Calendar</a>
+          </div>
+        </aside>
       </div>
     </section>
 
-    <!-- ============ 5. SUPPORTING LOCAL RUNNING CLUBS ============ -->
-    <section class="section ts-section find-us" id="clubs">
-      <div class="section-inner ts-clubs-grid">
-        <div class="ts-copy">
-          <p class="ts-eyebrow">— Supporting Local Running Clubs</p>
-          <h2 class="section-title">A Different Club Every Month</h2>
-          <p>Each month we invite a different running club to lead the session, showing off the variety of running communities across Stoke-on-Trent.</p>
-          <p>It's a chance for clubs to <strong>introduce themselves to new runners</strong>, grow their membership and help build an inclusive, city-wide running community.</p>
-        </div>
+    <!-- ============ HEADS UP ============ -->
+    <div class="xts-headsup" role="note">
+      <div class="xts-headsup-inner">
+        <span class="xts-headsup-tag">Heads up</span>
+        <p><b>December’s Track Social is on Monday 21 December</b>, a week earlier than usual. The stadium is closed on Monday 28 December for the bank holiday.</p>
+      </div>
+    </div>
+
+    <!-- ============ FEATURE TILES ============ -->
+    <section class="xts-band" aria-label="On the night">
+      <div class="xts-wrap xts-tiles">
+        <div class="xts-tile is-pink"><span class="xts-ico" aria-hidden="true">£0</span><div><b>Free entry</b><span>Every pace, every age 4+</span></div></div>
+        <div class="xts-tile is-red"><span class="xts-ico" aria-hidden="true">🎅</span><div><b>Festive dress code</b><span>Santa hats &amp; Christmas jumpers</span></div></div>
+        <div class="xts-tile is-dark"><span class="xts-ico" aria-hidden="true">☕</span><div><b>Goodwins Coffee</b><span>Festive hot chocolates &amp; hot drinks</span></div></div>
+        <div class="xts-tile is-green"><span class="xts-ico" aria-hidden="true">🍺</span><div><b>Bar open</b><span>Festive drinks</span></div></div>
+      </div>
+    </section>
+
+    <!-- ============ DRESS THE PART ============ -->
+    <section class="xts-band" id="night">
+      <div class="xts-wrap xts-split">
         <div>
-          <!-- CLUB LOGOS: swap each .ts-club-logo div for <img src="images/club-NAME.png" alt="NAME logo" class="ts-club-logo" loading="lazy" decoding="async"> -->
-          <div class="ts-club-cards">
-            <div class="ts-club"><div class="ts-club-logo">MARA</div><b>MARA Run Club</b><a href="https://www.instagram.com/mararunclub" target="_blank" rel="noopener">@mararunclub</a></div>
-            <div class="ts-club"><div class="ts-club-logo">JRC</div><b>Just Run Club</b><a href="https://www.instagram.com/justrunclubuk" target="_blank" rel="noopener">@justrunclubuk</a></div>
-            <div class="ts-club"><div class="ts-club-logo">LAG</div><b>Like A Girl Run Club</b><a href="https://www.instagram.com/likeagirlrunclub" target="_blank" rel="noopener">@likeagirlrunclub</a></div>
-            <div class="ts-club"><div class="ts-club-logo">FIT</div><b>Stoke F.I.T.</b><a href="https://www.instagram.com/stokef.i.t" target="_blank" rel="noopener">@stokef.i.t</a></div>
-          </div>
-          <div class="ts-club-cta">
-            <b>Want your running club to lead a Track Social?</b>
-            <a href="mailto:info@northwoodstadium.co.uk?subject=Leading%20a%20Track%20Social" class="btn-pink">Enquire Now</a>
-          </div>
+          <p class="xts-eyebrow">Dress the part</p>
+          <h2 class="xts-h2">Hats on.<br><span class="is-red">Jumpers out.</span></h2>
+          <p class="xts-text">It’s our Christmas special, so we want the track looking festive. Santa hats, Christmas jumpers, tinsel, flashing antlers: anything goes. Run in it, jog in it or just walk a lap in it.</p>
+          <ol class="xts-tips">
+            <li><b>Wrap up warm.</b> It’ll be dark and cold, so bring layers you can peel off.</li>
+            <li><b>Bright is good.</b> Light colours or reflective bits help on a December evening.</li>
+          </ol>
         </div>
+        <figure class="xts-photo">
+          <svg class="xts-hat" viewBox="0 0 60 48" aria-hidden="true"><path d="M8 38 Q13 9 38 6 Q53 8 54 27 Q46 16 36 18 Q30 26 30 38 Z" fill="#D8262C"/><path d="M14 30 Q20 14 36 11" stroke="#FF6B5E" stroke-width="2" fill="none" opacity=".6"/><rect x="3" y="33" width="36" height="11" rx="5.5" fill="#fff"/><circle cx="54" cy="28" r="6" fill="#fff"/></svg>
+          <img src="images/runners.jpg" alt="Runners lining up on the Northwood track at a Track Social" loading="lazy" decoding="async">
+        </figure>
       </div>
     </section>
 
-    <!-- ============ 6. MORE THAN RUNNING ============ -->
-    <section class="section ts-section ts-dark" id="more">
-      <div class="section-inner">
-        <p class="ts-eyebrow">— More Than Running</p>
-        <h2 class="section-title">Come for the Run. Stay for the Atmosphere.</h2>
-        <div class="ts-more">
-          <figure class="wide tall"><img src="images/social.jpg" alt="Runners at the Solace drinks stand after a Track Social" style="object-position: 45% 40%;" loading="lazy" decoding="async"><figcaption>Refreshments</figcaption></figure>
-          <figure><img src="images/dj.jpg" alt="DJs at the decks watching runners go past on the track" style="object-position: 50% 55%;" loading="lazy" decoding="async"><figcaption>Music</figcaption></figure>
-          <figure><img src="images/food-vendor.jpg" alt="MrBigz Flavours serving food at a Track Social" style="object-position: center 36%;" loading="lazy" decoding="async"><figcaption>Food</figcaption></figure>
-          <figure class="wide"><img src="images/trophy.jpg" alt="A group on the track holding a 4 in 48 4 Dougie Mac plaque" style="object-position: center 38%;" loading="lazy" decoding="async"><figcaption>Community</figcaption></figure>
-        </div>
-        <div class="ts-welcome">
-          <p>Track Socials bring together local businesses, food vendors, DJs, fitness brands and families. <strong>You don't have to run to come along.</strong> Plenty of people come just for the music, the food and the company.</p>
+    <!-- ============ HOW THE NIGHT WORKS ============ -->
+    <section class="xts-band is-alt">
+      <div class="xts-wrap">
+        <p class="xts-eyebrow">How the night works</p>
+        <h2 class="xts-h2">Six steps to a <span class="is-gold">Merry Monday.</span></h2>
+        <ol class="xts-steps">
+          <li style="--s: var(--ts-pink-hot)"><span>01</span><b>Festive warm-up</b><p>Get going together on the track</p></li>
+          <li style="--s: #E8322B"><span>02</span><b>Track session</b><p>Run, jog or walk. Every pace is welcome</p></li>
+          <li style="--s: #F4C542"><span>03</span><b>Cool-down</b><p>Ease off together</p></li>
+          <li style="--s: #3FB55B"><span>04</span><b>Hot chocolates</b><p>Festive hot chocolates from Goodwins Coffee</p></li>
+          <li style="--s: var(--ts-pink-hot)"><span>05</span><b>Festive drinks</b><p>The bar is open with Christmas drinks</p></li>
+          <li style="--s: #E8322B"><span>06</span><b>Photos &amp; community</b><p>Show off the jumper, meet new people</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ ONE LAST LAP OF 2026 ============ -->
+    <section class="xts-band">
+      <div class="xts-wrap">
+        <div class="xts-head-row">
           <div>
-            <p style="font-size:13px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;color:rgba(255,255,255,0.6);margin-bottom:12px;">Businesses who've been part of it</p>
-            <ul class="ts-partners"><li>SOLACE Performance</li><li>Goodwins Coffee</li><li>MrBigz</li><li>Mughal Café</li><li>Peppers Bar</li><li>Prep Cuisine</li><li>WeAreSettingz</li><li>PlayBox</li></ul>
+            <p class="xts-eyebrow">Thank you, Stoke</p>
+            <h2 class="xts-h2">One last lap <span class="is-pink">of 2026.</span></h2>
           </div>
+          <p class="xts-text xts-head-note">Thank you to every runner, club and partner who has made Track Social what it is this year. Let’s finish it properly.</p>
+        </div>
+        <div class="xts-gallery">
+          <figure class="big"><img src="images/runners.jpg" alt="Runners lining up on the Northwood track" style="object-position: center 60%;" loading="lazy" decoding="async"></figure>
+          <figure><img src="images/running.jpg" alt="Runners of different abilities on the track at a Track Social" loading="lazy" decoding="async"></figure>
+          <figure><img src="images/warm-up.jpg" alt="Runners doing a lunge warm-up down the Northwood track" loading="lazy" decoding="async"></figure>
+          <figure><img src="images/social.jpg" alt="Runners at the drinks stand after a Track Social" style="object-position: 45% 40%;" loading="lazy" decoding="async"></figure>
+          <figure><img src="images/group.jpg" alt="Track Social runners in front of the grandstand" style="object-position: center 58%;" loading="lazy" decoding="async"></figure>
+        </div>
+        <div class="xts-stats">
+          <div><b>150+</b><span>runners at our August 2026 event</span></div>
+          <div><b>10+</b><span>local running clubs involved</span></div>
+          <div><b>£0</b><span>to take part, every month</span></div>
+          <div><b>Monthly</b><span>last Monday of every month</span></div>
+        </div>
+        <p class="xts-clubs">Clubs who’ve led a session: <b>MARA Run Club · Just Run Club · Like A Girl Run Club · Stoke F.I.T.</b> and more</p>
+      </div>
+    </section>
+
+    <!-- ============ FAQS ============ -->
+    <section class="xts-band is-alt" id="faq">
+      <div class="xts-wrap xts-faq">
+        <div>
+          <p class="xts-eyebrow">Christmas FAQs</p>
+          <h2 class="xts-h2">Good to <span class="is-gold">know.</span></h2>
+          <p class="xts-text">Anything else? Email <a href="mailto:info@northwoodstadium.co.uk">info@northwoodstadium.co.uk</a> or call <a href="tel:07547438786">07547 438786</a>.</p>
+        </div>
+        <div class="xts-faq-list">
+          <details open><summary>Do I have to dress up?</summary><p>Not at all, but it’s more fun if you do. A Santa hat is plenty.</p></details>
+          <details open><summary>Why is it on the 21st?</summary><p>Track Social is normally the last Monday of the month, but the stadium is closed on Monday 28 December for the bank holiday, so we’ve moved it a week earlier.</p></details>
+          <details><summary>Is it still free?</summary><p>Yes. Track Social is free, whether you run or just come for the atmosphere. Please register so we know how many people to expect.</p></details>
+          <details><summary>Where do we meet?</summary><p>At the grandstand, in front of the athletics track. Northwood Stadium, Keelings Road, Northwood, Stoke-on-Trent ST1 6PA.</p></details>
+          <details><summary>Where can I park?</summary><p>Park at the Keelings Road Car Park, which costs £1.50 for 4 hours.</p></details>
         </div>
       </div>
     </section>
 
-    <!-- ============ 7. OUR COMMUNITY IN ACTION ============
-         STATS: update the numbers below as the programme grows. -->
-    <section class="section ts-section find-us" id="community">
-      <div class="section-inner">
-        <p class="ts-eyebrow">— Our Community in Action</p>
-        <h2 class="section-title">Stoke Runs Here</h2>
-        <div class="ts-stats">
-          <div class="ts-stat"><b>150+</b><span>Attendees at our August 2026 Track Social</span></div>
-          <div class="ts-stat"><b>10+</b><span>Local running clubs involved</span></div>
-          <div class="ts-stat"><b>£0</b><span>Free to take part, every time</span></div>
-          <div class="ts-stat"><b>Monthly</b><span>Events getting Stoke moving</span></div>
+    <!-- ============ SEE YOU ON THE TRACK ============ -->
+    <section class="xts-final">
+      <div class="xm-lights xts-final-lights" data-xm-lights aria-hidden="true"></div>
+      <div class="xts-wrap">
+        <p class="xts-eyebrow">Monday 21 December · 6:30pm · Free</p>
+        <h2 class="xts-final-title">See you on the track <span>this Christmas.</span></h2>
+        <div class="xts-actions is-center">
+          <a href="activitybooking.html" class="btn-pink" data-ts-register="final" data-ts-fallback="activitybooking.html">Register for Free</a>
         </div>
-        <div class="ts-gal">
-          <figure class="big"><img src="images/group.jpg" alt="Track Social runners gathered in front of the Northwood grandstand" style="object-position: center 58%;" loading="lazy" decoding="async"></figure>
-          <figure><img src="images/runners.jpg" alt="Runners lining up on the Northwood track" style="object-position: center 60%;" loading="lazy" decoding="async"></figure>
-          <figure><img src="images/running.jpg" alt="Runners of different abilities on the track at a Track Social" style="object-position: 60% center;" loading="lazy" decoding="async"></figure>
-          <figure><img src="images/candid.jpg" alt="A smiling runner during the Track Social warm-up" style="object-position: 45% 30%;" loading="lazy" decoding="async"></figure>
-          <figure><img src="images/warm-up.jpg" alt="A long line of runners doing a lunge warm-up down the Northwood track" style="object-position: 65% center;" loading="lazy" decoding="async"></figure>
-        </div>
-        <!-- TESTIMONIALS: hidden until Northwood send real quotes.
-             Replace the placeholders (first name + club or "first-timer"), then delete the "hidden" attribute below to show them. -->
-        <div class="ts-quotes" hidden>
-          <blockquote><p><span class="tbc">[Participant quote]</span></p><cite>— <span class="tbc">[Name, first-timer]</span></cite></blockquote>
-          <blockquote><p><span class="tbc">[Participant quote]</span></p><cite>— <span class="tbc">[Name, running club]</span></cite></blockquote>
-          <blockquote><p><span class="tbc">[Participant quote]</span></p><cite>— <span class="tbc">[Name, partner business]</span></cite></blockquote>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ FAQ ============ -->
-    <section class="section ts-section" id="faq">
-      <div class="section-inner">
-        <p class="ts-eyebrow">— Questions</p>
-        <h2 class="section-title">Track Social FAQs</h2>
-        <div class="ts-faq">
-          <details><summary>How much does it cost?</summary><p>Nothing. Track Socials are free to attend, whether you run or just come for the atmosphere.</p></details>
-          <details><summary>Do I need running experience?</summary><p>No. The session is designed for every ability, from first-timers to club runners. Go at your own pace, walk if you need to, and nobody will judge you.</p></details>
-          <details><summary>How do I register?</summary><p>Tap "Register for Free" on this page. It takes a minute on your phone and helps us know how many people to expect.</p></details>
-          <details><summary>What should I wear?</summary><p>Comfortable sports clothing and running trainers. Bring a layer for afterwards and a water bottle. Spikes aren't needed.</p></details>
-          <details><summary>Where is it?</summary><p>Northwood Stadium, Keelings Road, Northwood, Stoke-on-Trent ST1 6PA. Head for the athletics track in front of the grandstand.</p></details>
-          <details><summary>Where do we meet?</summary><p>Meet at the grandstand, in front of the athletics track.</p></details>
-          <details><summary>Is there parking?</summary><p>Yes. Park at the Keelings Road Car Park, which costs £1.50 for 4 hours.</p></details>
-          <details><summary>Is it accessible?</summary><p>Yes. The venue, grandstand and track are all accessible for wheelchair users, and we have accessible toilets on site. If you have any other questions about access, get in touch before the event and we'll help.</p></details>
-          <details><summary>Can children take part?</summary><p>Yes. Children aged 4 and over are welcome to take part in the Track Social.</p></details>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ 8. GET INVOLVED ============ -->
-    <section class="section ts-section ts-dark track-band" id="register" style="--band-track-color: var(--ts-pink); --band-track-opacity: 0.35;">
-      <div class="section-inner">
-        <p class="ts-eyebrow">— Get Involved</p>
-        <h2 class="section-title">One Track. One Community.</h2>
-        <div class="ts-involve">
-          <div class="ts-inv lead">
-            <span class="ts-inv-num">01</span>
-            <h3>Join Our Next Track Social</h3>
-            <p>Individuals, friends and families are all welcome, whatever your experience or fitness level.</p>
-            <a href="#next" class="btn-pink" data-ts-register="involved">Register for Free</a>
-          </div>
-          <div class="ts-inv">
-            <span class="ts-inv-num">02</span>
-            <h3>Become a Guest Running Club</h3>
-            <p>Lead a future session and introduce your club to runners across the city.</p>
-            <a href="mailto:info@northwoodstadium.co.uk?subject=Guest%20running%20club%20-%20Track%20Social" class="btn-ghost-pink">Get in Touch</a>
-          </div>
-          <div class="ts-inv">
-            <span class="ts-inv-num">03</span>
-            <h3>Become a Community Partner</h3>
-            <p>Local businesses, food vendors, fitness brands and community groups: support or take part in a future Track Social.</p>
-            <a href="mailto:info@northwoodstadium.co.uk?subject=Track%20Social%20partnership" class="btn-ghost-pink">Partner With Us</a>
-          </div>
-        </div>
-        <div class="ts-follow">
-          <p>Join our WhatsApp group for dates and announcements, and follow along for photos from every Track Social.</p>
-          <div class="ts-follow-links">
-            <!-- WHATSAPP: paste the community/group invite link here -->
-            <a href="#" class="wa" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.2.5.1.6 0l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg> Join the WhatsApp group</a>
-            <a href="https://www.instagram.com/northwoodstadium" target="_blank" rel="noopener">Instagram</a>
-            <a href="https://www.facebook.com/people/Northwood-Community-Sports/100090664912680/?locale=en_GB" target="_blank" rel="noopener">Facebook</a>
-          </div>
-        </div>
+        <p class="xts-next">Next up in 2027: Monday 25 January · Want your club to lead a session? <a href="mailto:info@northwoodstadium.co.uk?subject=Leading%20a%20Track%20Social%20session">Get in touch</a></p>
       </div>
     </section>
 
